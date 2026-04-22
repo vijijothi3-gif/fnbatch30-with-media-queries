@@ -1,0 +1,341 @@
+*
+{
+    margin: 0%;
+    padding: 0%;
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+    padding-top: 40px;
+    background-color: rgb(70, 72, 71);
+    height: 50px;
+    border: 2px;
+    border-radius: 30px;
+    margin-left: 50px;
+    margin-left: 50px;
+    margin-top: 50px;
+    width:90%;
+}
+nav a{
+    color: white;
+    padding-left: 20px; 
+}
+
+#about{
+    border: 2px;
+    border-color:black;
+    background-color: #e6ffe6;
+    border-radius: 40px;
+    width: 90%;
+    height:400px;
+    margin-left: 50px;
+    margin-right: 20px;
+    
+
+}
+h1{
+    font-size:50px;
+    font-family:"Playwrite IE", cursive;
+    text-align: center;
+    justify-content: center;
+}
+ #about img{
+    border:2px;
+    border: 2px solid navy;
+    border-radius: 50px;
+    border-color: black;
+    margin-left: 440px;
+    
+}
+p{
+ text-align: center;
+}
+#about span{
+    color: blue;
+    font-weight: bold;
+}
+
+
+
+main{
+    background-image: url(gallery/rose.jpg);
+  background-repeat: no-repeat;
+  background-position: right center;
+  background-attachment: fixed;
+  background-size: 50%;
+    background-color: rgb(219, 227, 223);
+    border: 2px solid black;
+    border-radius: 10px;
+    
+    
+}
+
+main{
+    margin-left: 20px;
+    margin-right: 20px;
+
+}
+
+.pr1,.pr2,.pr3{
+    border-color: black;
+    background-color: rgb(148, 176, 159);
+    padding: 40px;
+    margin: 40px;
+    border-radius:20px;
+    width: 270px;
+    height: 90px;
+    
+}
+.pr1 a{
+align-items: center;
+justify-content: center;
+}
+h1{
+    padding-left: 20px;
+}
+
+#skill{
+    background-color: rgb(219, 227, 223);
+    border: 2px solid black;
+    border-radius: 10px;
+    margin-left: 20px;
+    margin-right: 20px;
+}
+button{
+font-weight: bold;
+    background-color: rgb(46, 97, 73);
+    border-radius:30px;
+    padding: 10px;
+    margin-top:  40px;
+    margin-left: 250px;
+    width:50%;
+}
+button:hover{
+background-color: rgb(189, 186, 192);
+color: rgb(88, 72, 72);
+
+}
+form{
+    margin-left: 20px;
+    border: 2px solid black;
+    padding-left: 20px;
+    padding-top: 20px;
+    margin: top 20px;
+    margin-right: 20px;
+    margin: bottom 100px; 
+    width: 400px;
+    margin-left: 250px;
+
+}
+ 
+label{
+    display: block;
+}
+ span{
+    color: rgb(235, 10, 10);
+}
+form{
+    color:black;
+    font-weight: bold;
+    
+
+}
+
+
+input[type="text"],input[type="tel"],input[type="email"],input[type="password"]  
+{
+    padding-left: 20px;
+    border-radius: 5%;
+    width: 80%;
+    height: 35px;
+}
+    
+textarea
+{
+    width:340px;
+}
+#footer{
+    padding-top: 20px; 
+    background-color: rgb(48, 67, 55);
+    color: white;
+    width:100%;
+    height:200px;
+font-weight: bold;
+}
+.icon{
+    display: flex;
+    margin-left: 450px;
+    gap: 20px;
+}
+body{
+    background-color:rgb(144, 140, 140);
+}
+@media screen and (max-width:700px)
+{
+
+
+nav{
+    font-size: x-small;
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+
+    padding-top: 20px;
+    background-color: #191970;
+    height: 25px;
+    border: 2px;
+    border-radius: 15px;
+    margin-left: 10px;
+    margin-left: 10px;
+    margin-top: 10px;
+    width:90%;
+}
+nav a{
+    color: white;
+    padding-left: 10px; 
+}
+#about{
+    font-size: small;
+    border: 2px;
+    border-color:black;
+    background-color: #ebeff0;
+    border-radius: 20px;
+    width: 90%;
+    height:400px;
+    margin-left: 20px;
+    margin-right: 20px;
+    
+
+}
+h1{
+    font-size:20px;
+    font-family:"Playwrite IE", cursive;
+    text-align: center;
+    justify-content: center;
+}
+  #about img{
+    width:40px;
+    height: 40px;
+    border:2px;
+    border: 2px solid rgb(12, 12, 14);
+    border-radius: 50px;
+    margin-left: 120px;
+    
+}
+p{
+ text-align: center;
+}
+#about span{
+    color: red;
+    font-weight: bold;
+}
+ main{
+    font-size: small;
+    background-color:white;
+    border: 2px;
+    border-radius: 10px;
+    padding:20px;
+    margin: 20px;
+    
+}
+
+main{
+    margin-left: 20px;
+    margin-right: 20px;
+
+}
+
+.pr1,.pr2,.pr3{
+    border-color: black;
+    background-color: rgb(114, 110, 96);
+    padding: 30px;
+    margin: 20px;
+    border-radius:20px;
+    width: 200px;
+    height: 70px;
+    
+}
+.pr1 a{
+align-items: center;
+justify-content: center;
+} 
+#skill{
+    background-color: white;
+    border: 2px solid black;
+    border-radius: 10px;
+    margin-left: 20px;
+    margin-right: 20px;
+     padding-top: 25px;
+}
+button{
+    font-size: small;
+font-weight: bold;
+    background-color: rgb(114, 110, 96);
+    border-radius:10px;
+    padding: 10px;
+    margin-top:  10px;
+    margin-left: 100px;
+    width:30%;
+}
+button:hover{
+background-color: rgb(138, 17, 171);
+color: rgb(154, 177, 23);
+
+}
+form{
+    margin-left: 20px;
+    border: 2px solid black;
+    padding-left: 10px;
+    padding-top: 20px;
+    margin: top 10px;
+    margin-right: 10px;
+    width: 230px;
+    margin-left: 50px;
+
+}
+ 
+label{
+    display: block;
+}
+ span{
+    color: rgb(235, 10, 10);
+}
+form{
+    color:black;
+    font-weight: bold;
+    
+
+}
+
+
+input[type="text"],input[type="tel"],input[type="email"],input[type="password"]  
+{
+    padding-left: 20px;
+    border-radius: 5%;
+    width: 80%;
+    height: 30px;
+}
+    
+textarea
+{
+    width:200px;
+}
+#footer{
+    font-size: small;
+    padding-top: 20px; 
+    background-color: rgb(2, 33, 33);
+    color: white;
+    width:100%;
+    height:200px;
+font-weight: bold;
+}
+.icon{
+    display: flex;
+    margin-left: 120px;
+    gap: 20px;
+}
+body{
+    background-color:#778899
+}
+}
