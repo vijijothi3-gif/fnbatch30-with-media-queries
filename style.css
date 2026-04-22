@@ -45,7 +45,7 @@ h1{
     border: 2px solid navy;
     border-radius: 50px;
     border-color: black;
-    margin-left: 440px;
+    margin-left: 490px;
     
 }
 p{
@@ -165,13 +165,13 @@ font-weight: bold;
 }
 .icon{
     display: flex;
-    margin-left: 450px;
+    margin-left: 480px;
     gap: 20px;
 }
 body{
     background-color:rgb(144, 140, 140);
 }
-@media screen and (max-width:700px)
+@media screen and (max-width:480px)
 {
 
 
